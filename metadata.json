@@ -1,0 +1,6 @@
+{
+  "name": "Video Merger",
+  "description": "Precision multi-tier Android video merging studio with stream-copy, lossless remuxing, and hardware-accelerated export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
